@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Real documents / spreadsheets contain personal data - never commit
+*.pdf
+*.xlsx
+!tests/fixtures/*.xlsx
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
